@@ -14,6 +14,11 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private LayerMask groundLayer;
     [SerializeField] private Vector2 groundCheckSize = new Vector2(0.9f, 0.1f);
 
+    [SerializeField] private float invulnerableDuration = 1f;
+    private float invulnerableTimer;
+
+    [SerializeField] private CameraShake cameraShake;
+
     private const int IDLE = 0, RUN = 1, JUMP = 2, FALL = 3;
     private float moveInput;
     private bool upHeld;
@@ -36,6 +41,9 @@ public class PlayerController : MonoBehaviour
         GroundCheck();
         HandleInput();
         UpdateAnimation();
+
+        if (invulnerableTimer > 0f)
+            invulnerableTimer -= Time.deltaTime;
     }
     private void FixedUpdate()
     {
@@ -50,6 +58,11 @@ public class PlayerController : MonoBehaviour
             isJumping = false;
             jumpRequested = false;
         }
+    }
+    private void OnTriggerStay2D(Collider2D other)
+    {
+        if (other.CompareTag("Enemy"))
+            TakeDamage();
     }
     private void OnDrawGizmosSelected()
     {
@@ -106,5 +119,13 @@ public class PlayerController : MonoBehaviour
             state = FALL;
 
         ac.SetInteger("AnimState", state);
+    }
+    private void TakeDamage()
+    {
+        if (invulnerableTimer > 0f) return;
+
+        invulnerableTimer = invulnerableDuration;
+        cameraShake.Shake();
+        ac.SetTrigger("Hit");
     }
 }
