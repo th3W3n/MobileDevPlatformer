@@ -11,31 +11,77 @@ public class EnemyController : MonoBehaviour
     [SerializeField] private float edgeCheckDepth = 0.3f;
     [SerializeField] private float wallCheckDistance = 0.1f;
 
+    [Header("Sight & Attack")]
+    [SerializeField] private LayerMask playerLayer;
+    [SerializeField] private float sightRange = 6f;
+    [SerializeField] private float chaseSpeed = 4f;
+    [SerializeField] private float attackRange = 1.2f;
+    [SerializeField] private float attackCooldown = 1f;
+
     private Rigidbody2D rb;
     private Collider2D col;
+    private Animator ac;
     private int dir; // +1 = moving right, -1 = moving left
+    private float attackTimer;
+    private bool seesPlayer;
 
     private void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
         col = GetComponent<Collider2D>();
+        ac = GetComponent<Animator>();
         dir = GetFacingDir();
     }
 
     private void FixedUpdate()
     {
-        Vector2 origin = frontCheck.position;
-        Vector2 forward = Vector2.right * dir;
+        if (attackTimer > 0f) attackTimer -= Time.fixedDeltaTime;
 
-        bool grounded = col.IsTouchingLayers(groundLayer);
-        bool groundAhead = Physics2D.Raycast(origin, Vector2.down, edgeCheckDepth, groundLayer);
-        bool wallAhead = Physics2D.Raycast(origin, forward, wallCheckDistance, groundLayer);
+        RaycastHit2D hit = Physics2D.Linecast
+        (transform.position, SightEnd(), groundLayer | playerLayer);
+        seesPlayer = hit &&
+        ((1 << hit.collider.gameObject.layer) & playerLayer) != 0;
+        bool blocked = col.IsTouchingLayers(groundLayer) && !CanMoveForward();
 
-        if (grounded && (!groundAhead || wallAhead))
-            Flip();
-
-        rb.linearVelocity = new Vector2(dir * speed, rb.linearVelocity.y);
+        if (seesPlayer && hit.distance > attackRange && !blocked) //Chase
+            SetSpeed(chaseSpeed);
+        else if (seesPlayer) //close enough, or at an edge/wall
+            Attack();
+        else if (attackTimer > 0f) //let the attack anim finish
+            SetSpeed(0f);
+        else
+            Patrol(blocked); //Patrol
     }
+
+    private void Patrol(bool blocked)
+    {
+        if (blocked) Flip();
+        SetSpeed(speed);
+    }
+
+    private void Attack()
+    {
+        SetSpeed(0f);
+        if (attackTimer > 0f) return;
+
+        ac.SetTrigger("Attack");
+        attackTimer = attackCooldown;
+    }
+
+    private bool CanMoveForward()
+    {
+        Vector2 origin = frontCheck.position;
+        bool groundAhead = Physics2D.Raycast
+        (origin, Vector2.down, edgeCheckDepth, groundLayer);
+        bool wallAhead = Physics2D.Raycast
+        (origin, Vector2.right * dir, wallCheckDistance, groundLayer);
+        return groundAhead && !wallAhead;
+    }
+
+    private void SetSpeed(float s)
+    => rb.linearVelocity = new Vector2(dir * s, rb.linearVelocity.y);
+
+    private Vector3 SightEnd() => transform.position + Vector3.right * dir * sightRange;
 
     private void Flip()
     {
@@ -53,13 +99,19 @@ public class EnemyController : MonoBehaviour
 
     private void OnDrawGizmosSelected()
     {
+        if (!Application.isPlaying) dir = GetFacingDir();
+        Vector3 eye = transform.position;
+
+        Gizmos.color = seesPlayer ? Color.green : Color.red; //sight line
+        Gizmos.DrawLine(eye, SightEnd());
+        Gizmos.color = Color.magenta; //attack range
+        Gizmos.DrawWireSphere(eye + Vector3.right * dir * attackRange, 0.1f);
+
         if (frontCheck == null) return;
         Vector3 o = frontCheck.position;
-        int d = Application.isPlaying ? dir : GetFacingDir();
-
-        Gizmos.color = Color.yellow; // cliff ray
+        Gizmos.color = Color.yellow; //cliff ray
         Gizmos.DrawLine(o, o + Vector3.down * edgeCheckDepth);
-        Gizmos.color = Color.cyan; // wall ray
-        Gizmos.DrawLine(o, o + Vector3.right * d * wallCheckDistance);
+        Gizmos.color = Color.cyan; //wall ray
+        Gizmos.DrawLine(o, o + Vector3.right * dir * wallCheckDistance);
     }
 }

@@ -9,15 +9,23 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float responsiveness = 10f;
     //change jumpImpulse & rb gravity scale to get the right jump height and speed
     [SerializeField] private float jumpImpulse = 30f;
-    [SerializeField] private Transform spawnPoint;
     [SerializeField] private Transform groundCheck;
     [SerializeField] private LayerMask groundLayer;
     [SerializeField] private Vector2 groundCheckSize = new Vector2(0.9f, 0.1f);
 
+    private Vector2 spawnPos;
+
     [SerializeField] private float invulnerableDuration = 1f;
     private float invulnerableTimer;
+    [SerializeField] private float respawnDuration = 2f;
+    private bool isDead;
 
     [SerializeField] private CameraShake cameraShake;
+
+    [Header("Health")]
+    [SerializeField] private int maxHealth = 5;
+    [SerializeField] private HealthBar healthBar;
+    private int health;
 
     private const int IDLE = 0, RUN = 1, JUMP = 2, FALL = 3;
     private float moveInput;
@@ -29,12 +37,20 @@ public class PlayerController : MonoBehaviour
     private Animator ac;
     private SpriteRenderer sr;
 
+    private MovingPlatform platform;
+
 
     private void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
         ac = GetComponent<Animator>();
         sr = GetComponent<SpriteRenderer>();
+    }
+    private void Start()
+    {
+        spawnPos = transform.position;
+        health = maxHealth;
+        healthBar.SetHealth(health, maxHealth);
     }
     private void Update()
     {
@@ -47,16 +63,17 @@ public class PlayerController : MonoBehaviour
     }
     private void FixedUpdate()
     {
+        if (isDead) return;
         Move();
     }
     private void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.CompareTag("DeathZone") && spawnPoint != null)
+        if (other.CompareTag("DeathZone"))
+            Die();
+        else if (other.TryGetComponent(out Flag flag))
         {
-            rb.linearVelocity = Vector2.zero;
-            rb.position = spawnPoint.position;
-            isJumping = false;
-            jumpRequested = false;
+            spawnPos = flag.transform.position;
+            flag.SetReached();
         }
     }
     private void OnTriggerStay2D(Collider2D other)
@@ -89,12 +106,14 @@ public class PlayerController : MonoBehaviour
     }
     private void Move()
     {
-        float targetSpeed = moveInput * maxSpeed;
+        float platformVx = platform != null ? platform.Velocity.x : 0f;
+        float targetSpeed = moveInput * maxSpeed + platformVx;
         float speedDiff = targetSpeed - rb.linearVelocity.x;
         rb.AddForce(Vector2.right * speedDiff * responsiveness * rb.mass);
 
         if (jumpRequested)
         {
+            GM.Instance.SoundManager.PlaySFX(AudioName.JUMP);
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, 0f);
             rb.AddForce(Vector2.up * jumpImpulse, ForceMode2D.Impulse);
             jumpRequested = false;
@@ -103,9 +122,12 @@ public class PlayerController : MonoBehaviour
     }
     private void GroundCheck()
     {
-        isGrounded = Physics2D.OverlapBox(groundCheck.position, groundCheckSize, 0f, groundLayer);
+        Collider2D ground = Physics2D.OverlapBox(groundCheck.position, groundCheckSize, 0f, groundLayer);
+        isGrounded = ground != null;
+        platform = isGrounded ? ground.GetComponent<MovingPlatform>() : null;
 
-        if (isGrounded && rb.linearVelocity.y <= 0.01f)
+        float platformVy = platform != null ? platform.Velocity.y : 0f;
+        if (isGrounded && rb.linearVelocity.y - platformVy <= 0.01f)
             isJumping = false;
     }
     private void UpdateAnimation()
@@ -123,9 +145,39 @@ public class PlayerController : MonoBehaviour
     private void TakeDamage()
     {
         if (invulnerableTimer > 0f) return;
-
         invulnerableTimer = invulnerableDuration;
+
+        GM.Instance.SoundManager.PlaySFX(AudioName.HURT);
+        health--;
+        healthBar.SetHealth(health, maxHealth);
         cameraShake.Shake();
         ac.SetTrigger("Hit");
+
+        if (health <= 0) Die();
+    }
+
+    private void Die()
+    {
+        if (isDead) return; //only die once
+        isDead = true;
+
+        GM.Instance.SoundManager.PlaySFX(AudioName.DEATH);
+        rb.linearVelocity = Vector2.zero;
+        rb.simulated = false;
+        Invoke(nameof(Respawn), respawnDuration);
+    }
+
+    private void Respawn()
+    {
+        GM.Instance.SoundManager.PlaySFX(AudioName.RESPAWN);
+        rb.simulated = true;
+        rb.position = spawnPos;
+        isJumping = false;
+        jumpRequested = false;
+
+        health = maxHealth;
+        healthBar.SetHealth(health, maxHealth);
+        invulnerableTimer = invulnerableDuration; // brief safety after respawning
+        isDead = false;
     }
 }

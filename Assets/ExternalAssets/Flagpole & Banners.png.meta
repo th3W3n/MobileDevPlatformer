@@ -1,0 +1,888 @@
+fileFormatVersion: 2
+guid: 83b35924041ff9044bc8c4d428369884
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8214712717503235734
+    second: Flagpole & Banners_0
+  - first:
+      213: 9136088775300341373
+    second: Flagpole & Banners_1
+  - first:
+      213: 4799784011670626414
+    second: Flagpole & Banners_2
+  - first:
+      213: -4865114565773258356
+    second: Flagpole & Banners_3
+  - first:
+      213: 6057376436286897186
+    second: Flagpole & Banners_4
+  - first:
+      213: -9151869175789614809
+    second: Flagpole & Banners_5
+  - first:
+      213: 6164536225746382020
+    second: Flagpole & Banners_6
+  - first:
+      213: 8696199461126210816
+    second: Flagpole & Banners_7
+  - first:
+      213: -7860928465696246348
+    second: Flagpole & Banners_8
+  - first:
+      213: -1472434951931934965
+    second: Flagpole & Banners_9
+  - first:
+      213: 7316778345105046957
+    second: Flagpole & Banners_10
+  - first:
+      213: 6613656220699258340
+    second: Flagpole & Banners_11
+  - first:
+      213: -7795799982919520833
+    second: Flagpole & Banners_12
+  - first:
+      213: -801480055776598503
+    second: Flagpole & Banners_13
+  - first:
+      213: 9122930421916742599
+    second: Flagpole & Banners_14
+  - first:
+      213: 3696727598408164076
+    second: Flagpole & Banners_15
+  - first:
+      213: 7918037314058973178
+    second: Flagpole & Banners_16
+  - first:
+      213: -5913983789042093590
+    second: Flagpole & Banners_17
+  - first:
+      213: -5999027497052448657
+    second: Flagpole & Banners_18
+  - first:
+      213: 3198625349222399235
+    second: Flagpole & Banners_19
+  - first:
+      213: 2510482051163045206
+    second: Flagpole & Banners_20
+  - first:
+      213: 1084103505961317177
+    second: Flagpole & Banners_21
+  - first:
+      213: 8648208439638247888
+    second: Flagpole & Banners_22
+  - first:
+      213: -5107384846408474478
+    second: Flagpole & Banners_23
+  - first:
+      213: -7369795004474976849
+    second: Flagpole & Banners_24
+  - first:
+      213: -6171180793523949919
+    second: Flagpole & Banners_25
+  - first:
+      213: -1974845704648196718
+    second: Flagpole & Banners_26
+  - first:
+      213: 8269383066024567736
+    second: Flagpole & Banners_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 256
+    resizeAlgorithm: 0
+    textureFormat: 47
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Flagpole & Banners_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 122
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6960aa271b5800270800000000000000
+      internalID: 8214712717503235734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flagpole & Banners_1
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 122
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7ed5380658e9ce70800000000000000
+      internalID: 9136088775300341373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flagpole & Banners_2
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 122
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e602a36d0224c9240800000000000000
+      internalID: 4799784011670626414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flagpole & Banners_3
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 122
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8191833414ab7cb0800000000000000
+      internalID: -4865114565773258356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flagpole & Banners_4
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 122
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22cb3b386cf101450800000000000000
+      internalID: 6057376436286897186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flagpole & Banners_5
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 122
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 729863a29770ef080800000000000000
+      internalID: -9151869175789614809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flagpole & Banners_6
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 122
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cce3a44905dc8550800000000000000
+      internalID: 6164536225746382020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flagpole & Banners_7
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 85
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0050f50e55b1fa870800000000000000
+      internalID: 8696199461126210816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flagpole & Banners_8
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 85
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b53b6d953f58e290800000000000000
+      internalID: -7860928465696246348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flagpole & Banners_9
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 85
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b074a37663cd09be0800000000000000
+      internalID: -1472434951931934965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flagpole & Banners_10
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 85
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dadb140932b6a8560800000000000000
+      internalID: 7316778345105046957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flagpole & Banners_11
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 85
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ede455ca4d68cb50800000000000000
+      internalID: 6613656220699258340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flagpole & Banners_12
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 85
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbde51e2831cfc390800000000000000
+      internalID: -7795799982919520833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flagpole & Banners_13
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 85
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91620ecb22290e4f0800000000000000
+      internalID: -801480055776598503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flagpole & Banners_14
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 48
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c3b3f422e82b9e70800000000000000
+      internalID: 9122930421916742599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flagpole & Banners_15
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 48
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce260862a2a6d4330800000000000000
+      internalID: 3696727598408164076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flagpole & Banners_16
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 48
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: affe5ce4cf482ed60800000000000000
+      internalID: 7918037314058973178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flagpole & Banners_17
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 48
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae13ab6d31f4deda0800000000000000
+      internalID: -5913983789042093590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flagpole & Banners_18
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 48
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f685360964c2fbca0800000000000000
+      internalID: -5999027497052448657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flagpole & Banners_19
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 48
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30df5fddeccc36c20800000000000000
+      internalID: 3198625349222399235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flagpole & Banners_20
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 48
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65d319adf1607d220800000000000000
+      internalID: 2510482051163045206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flagpole & Banners_21
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 11
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 933749415628b0f00800000000000000
+      internalID: 1084103505961317177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flagpole & Banners_22
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 11
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d94c2471cb940870800000000000000
+      internalID: 8648208439638247888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flagpole & Banners_23
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 11
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2902c92da8cee19b0800000000000000
+      internalID: -5107384846408474478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flagpole & Banners_24
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 11
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa512d28d7a39b990800000000000000
+      internalID: -7369795004474976849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flagpole & Banners_25
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 11
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aeaa4db3cf8b5aa0800000000000000
+      internalID: -6171180793523949919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flagpole & Banners_26
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 11
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29dfc387b40f794e0800000000000000
+      internalID: -1974845704648196718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Flagpole & Banners_27
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 11
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b36602e510c2c270800000000000000
+      internalID: 8269383066024567736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 56d42113e4f73a742ba8b9ce2314e78a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":true,"gridCellCount":{"x":7.0,"y":4.0},"gridSpriteSize":{"x":22.0,"y":40.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+      - key: SpriteEditor.SliceOnImport
+        value: True
+    nameFileIdTable:
+      Flagpole & Banners_0: 8214712717503235734
+      Flagpole & Banners_1: 9136088775300341373
+      Flagpole & Banners_10: 7316778345105046957
+      Flagpole & Banners_11: 6613656220699258340
+      Flagpole & Banners_12: -7795799982919520833
+      Flagpole & Banners_13: -801480055776598503
+      Flagpole & Banners_14: 9122930421916742599
+      Flagpole & Banners_15: 3696727598408164076
+      Flagpole & Banners_16: 7918037314058973178
+      Flagpole & Banners_17: -5913983789042093590
+      Flagpole & Banners_18: -5999027497052448657
+      Flagpole & Banners_19: 3198625349222399235
+      Flagpole & Banners_2: 4799784011670626414
+      Flagpole & Banners_20: 2510482051163045206
+      Flagpole & Banners_21: 1084103505961317177
+      Flagpole & Banners_22: 8648208439638247888
+      Flagpole & Banners_23: -5107384846408474478
+      Flagpole & Banners_24: -7369795004474976849
+      Flagpole & Banners_25: -6171180793523949919
+      Flagpole & Banners_26: -1974845704648196718
+      Flagpole & Banners_27: 8269383066024567736
+      Flagpole & Banners_3: -4865114565773258356
+      Flagpole & Banners_4: 6057376436286897186
+      Flagpole & Banners_5: -9151869175789614809
+      Flagpole & Banners_6: 6164536225746382020
+      Flagpole & Banners_7: 8696199461126210816
+      Flagpole & Banners_8: -7860928465696246348
+      Flagpole & Banners_9: -1472434951931934965
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
