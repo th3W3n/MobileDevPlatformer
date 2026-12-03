@@ -31,9 +31,11 @@ public class GM : MonoBehaviour
         else
         {
             Destroy(gameObject);
+            return;
         }
 
         SoundManager = GetComponentInChildren<SoundManager>();
         SceneManager = GetComponentInChildren<SceneManager>();
+        Score = 0;
     }
 }

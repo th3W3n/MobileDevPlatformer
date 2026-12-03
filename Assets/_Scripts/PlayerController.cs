@@ -75,6 +75,8 @@ public class PlayerController : MonoBehaviour
             spawnPos = flag.transform.position;
             flag.SetReached();
         }
+        else if (other.TryGetComponent(out Coin coin))
+            coin.Collect();
     }
     private void OnTriggerStay2D(Collider2D other)
     {

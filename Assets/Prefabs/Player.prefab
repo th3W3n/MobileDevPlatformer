@@ -206,7 +206,7 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 64
   groundCheckSize: {x: 0.8, y: 0.1}
-  invulnerableDuration: 1
+  invulnerableDuration: 2
   respawnDuration: 1
   cameraShake: {fileID: 0}
   maxHealth: 5

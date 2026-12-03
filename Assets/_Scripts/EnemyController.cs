@@ -43,12 +43,12 @@ public class EnemyController : MonoBehaviour
         ((1 << hit.collider.gameObject.layer) & playerLayer) != 0;
         bool blocked = col.IsTouchingLayers(groundLayer) && !CanMoveForward();
 
-        if (seesPlayer && hit.distance > attackRange && !blocked) //Chase
-            SetSpeed(chaseSpeed);
-        else if (seesPlayer) //close enough, or at an edge/wall
-            Attack();
-        else if (attackTimer > 0f) //let the attack anim finish
+        if (attackTimer > 0f) //attacking: stand still
             SetSpeed(0f);
+        else if (seesPlayer && hit.distance > attackRange && !blocked)
+            SetSpeed(chaseSpeed); //Chase
+        else if (seesPlayer)
+            Attack(); //close enough, or at an edge/wall
         else
             Patrol(blocked); //Patrol
     }
@@ -62,8 +62,6 @@ public class EnemyController : MonoBehaviour
     private void Attack()
     {
         SetSpeed(0f);
-        if (attackTimer > 0f) return;
-
         ac.SetTrigger("Attack");
         attackTimer = attackCooldown;
     }

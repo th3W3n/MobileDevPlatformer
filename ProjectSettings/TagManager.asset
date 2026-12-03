@@ -6,7 +6,6 @@ TagManager:
   tags:
   - DeathZone
   - Enemy
-  - SavePoint
   layers:
   - Default
   - TransparentFX
